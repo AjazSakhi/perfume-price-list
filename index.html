@@ -1,193 +1,791 @@
+
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-HQKVD4TWJC"></script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aaliya Luxury Perfume | Live Price List</title>
+  <meta name="description" content="Explore attar and perfume prices at Aaliya Luxury Perfume. Search products and check available sizes.">
+  <meta name="theme-color" content="#ffffff">
 
-      gtag('config', 'G-HQKVD4TWJC');
-    </script>
+  <!-- Google Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-HQKVD4TWJC"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-HQKVD4TWJC');
+  </script>
 
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Aaliya Perfume Price Finder</title>
-    <style>
-        :root { 
-            --primary: #27ae60; 
-            --wa-green: #25D366; 
-            --bg: #f0f2f5; 
-        }
-        body { 
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
-            background: var(--bg); 
-            padding: 20px; 
-            margin: 0;
-        }
-        .box { 
-            max-width: 450px; 
-            margin: 20px auto; 
-            background: white; 
-            padding: 25px; 
-            border-radius: 15px; 
-            box-shadow: 0 4px 15px rgba(0,0,0,0.1); 
-        }
-        h2 { color: #1a1a1a; margin-top: 0; margin-bottom: 20px; text-align: center; }
+  <style>
+    :root {
+      --gold: #b28a36;
+      --gold-dark: #8c6824;
+      --gold-light: #f7f0df;
+      --text: #242424;
+      --muted: #777;
+      --border: #eee7d8;
+      --white: #fff;
+      --background: #faf9f6;
+    }
 
-        .search-container { position: relative; width: 100%; margin-bottom: 20px; }
+    * {
+      box-sizing: border-box;
+    }
 
-        #search { 
-            width: 100%; 
-            padding: 15px 45px 15px 15px; 
-            border: 2px solid #eee; 
-            border-radius: 10px; 
-            font-size: 16px; 
-            outline: none; 
-            transition: 0.3s;
-            box-sizing: border-box; 
-        }
-        #search:focus { border-color: var(--primary); }
+    body {
+      margin: 0;
+      background: var(--background);
+      color: var(--text);
+      font-family: Arial, Helvetica, sans-serif;
+    }
 
-        .clear-btn {
-            position: absolute;
-            right: 15px;
-            top: 50%;
-            transform: translateY(-50%);
-            background: #ccc;
-            color: white;
-            border-radius: 50%;
-            width: 20px;
-            height: 20px;
-            text-align: center;
-            line-height: 18px;
-            cursor: pointer;
-            font-weight: bold;
-            display: none; 
-            font-size: 12px;
-            user-select: none;
-        }
+    header {
+      background: var(--white);
+      border-bottom: 1px solid var(--border);
+      text-align: center;
+      padding: 28px 16px 22px;
+    }
 
-        .item { 
-            display: none; 
-            background: #fff;
-            border: 1px solid #eee;
-            border-radius: 10px;
-            padding: 15px;
-            margin-bottom: 12px;
-            text-align: left;
-            flex-direction: column;
-            gap: 10px;
-            transition: transform 0.2s;
-        }
-        .item:hover { transform: translateY(-2px); border-color: #ddd; }
-        
-        .info-row { display: flex; justify-content: space-between; align-items: center; width: 100%; }
-        .name { font-weight: 600; color: #333; font-size: 1.05em; }
-        .price { font-weight: bold; color: var(--primary); font-size: 1.1em; }
-        
-        .wa-btn {
-            background-color: var(--wa-green);
-            color: white;
-            text-decoration: none;
-            padding: 10px;
-            border-radius: 8px;
-            font-size: 14px;
-            font-weight: bold;
-            display: block;
-            text-align: center;
-            transition: background 0.3s;
-        }
-        .wa-btn:hover { background-color: #1eb954; }
-        
-        .show { display: flex !important; }
-    </style>
+    .brand {
+      color: var(--gold-dark);
+      font-family: Georgia, serif;
+      font-size: clamp(25px, 5vw, 36px);
+      font-weight: bold;
+      letter-spacing: 2px;
+      margin: 0;
+    }
+
+    .tagline {
+      color: var(--muted);
+      font-size: 12px;
+      letter-spacing: 3px;
+      margin: 9px 0 0;
+      text-transform: uppercase;
+    }
+
+    .gold-line {
+      width: 75px;
+      height: 2px;
+      background: var(--gold);
+      margin: 18px auto 0;
+    }
+
+    main {
+      width: min(900px, 94%);
+      margin: 25px auto 50px;
+    }
+
+    .intro {
+      text-align: center;
+      margin-bottom: 22px;
+    }
+
+    .intro h2 {
+      font-family: Georgia, serif;
+      font-size: 25px;
+      margin: 0 0 8px;
+      font-weight: normal;
+    }
+
+    .intro p {
+      color: var(--muted);
+      font-size: 14px;
+      margin: 0;
+    }
+
+    .search-area {
+      display: flex;
+      gap: 9px;
+      margin: 22px 0 12px;
+    }
+
+    input, select {
+      font-size: 15px;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 14px;
+      background: white;
+      color: var(--text);
+      outline: none;
+    }
+
+    input:focus, select:focus {
+      border-color: var(--gold);
+    }
+
+    #searchInput {
+      flex: 1;
+      min-width: 0;
+    }
+
+    button {
+      cursor: pointer;
+      border: 0;
+      border-radius: 10px;
+      font-size: 14px;
+      font-weight: bold;
+      padding: 12px 17px;
+    }
+
+    .clear-btn {
+      background: #eee9df;
+      color: #51452e;
+    }
+
+    .filters {
+      display: flex;
+      gap: 10px;
+      margin-bottom: 18px;
+    }
+
+    .filters select {
+      flex: 1;
+      min-width: 0;
+    }
+
+    .status {
+      color: var(--muted);
+      text-align: center;
+      font-size: 13px;
+      padding: 10px;
+    }
+
+    .status.error {
+      color: #b42318;
+    }
+
+    .status.success {
+      color: #287443;
+    }
+
+    .results-heading {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin: 15px 2px;
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    .product-list {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 12px;
+    }
+
+    .product-card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 13px;
+      padding: 17px;
+      box-shadow: 0 3px 12px rgba(60, 45, 15, 0.035);
+    }
+
+    .product-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 12px;
+    }
+
+    .product-name {
+      font-family: Georgia, serif;
+      font-size: 19px;
+      font-weight: bold;
+      line-height: 1.35;
+      overflow-wrap: anywhere;
+    }
+
+    .variant {
+      display: inline-block;
+      background: var(--gold-light);
+      color: var(--gold-dark);
+      border-radius: 5px;
+      font-size: 11px;
+      padding: 5px 8px;
+      margin-top: 7px;
+    }
+
+    .price-box {
+      text-align: right;
+      flex-shrink: 0;
+    }
+
+    .price-label {
+      color: var(--muted);
+      font-size: 11px;
+      display: block;
+      margin-bottom: 4px;
+    }
+
+    .price {
+      color: var(--gold-dark);
+      font-size: 23px;
+      font-weight: bold;
+    }
+
+    .size-label {
+      color: var(--muted);
+      font-size: 12px;
+      margin-top: 5px;
+    }
+
+    .product-bottom {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      border-top: 1px solid #f0ece4;
+      margin-top: 14px;
+      padding-top: 12px;
+    }
+
+    .available-sizes {
+      color: var(--muted);
+      font-size: 12px;
+      line-height: 1.5;
+    }
+
+    .whatsapp-btn {
+      background: #218c52;
+      color: white;
+      white-space: nowrap;
+      padding: 10px 13px;
+      font-size: 12px;
+    }
+
+    .empty {
+      text-align: center;
+      padding: 35px 15px;
+      color: var(--muted);
+      background: white;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+    }
+
+    .refresh-btn {
+      color: var(--gold-dark);
+      background: var(--gold-light);
+      padding: 8px 12px;
+      font-size: 12px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 25px 15px;
+      background: white;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 12px;
+      line-height: 1.8;
+    }
+
+    footer strong {
+      color: var(--gold-dark);
+    }
+
+    @media (max-width: 520px) {
+      header {
+        padding-top: 24px;
+      }
+
+      .search-area {
+        gap: 6px;
+      }
+
+      .clear-btn {
+        padding: 12px;
+      }
+
+      .product-card {
+        padding: 14px;
+      }
+
+      .product-name {
+        font-size: 17px;
+      }
+
+      .price {
+        font-size: 21px;
+      }
+
+      .product-bottom {
+        align-items: flex-start;
+        flex-direction: column;
+      }
+
+      .whatsapp-btn {
+        width: 100%;
+        padding: 12px;
+      }
+    }
+  </style>
 </head>
+
 <body>
 
-<div class="box">
-    <h2>Aaliya Luxury Perfume</h2>
-    
-    <div class="search-container">
-        <input type="text" id="search" placeholder="Enter perfume name..." onkeyup="filter()">
-        <span class="clear-btn" id="clearBtn" onclick="clearSearch()">&times;</span>
+  <header>
+    <h1 class="brand">AALIYA LUXURY PERFUME</h1>
+    <p class="tagline">The Essence of Luxury</p>
+    <div class="gold-line"></div>
+  </header>
+
+  <main>
+    <section class="intro">
+      <h2>Perfume & Attar Price List</h2>
+      <p>Search your favourite fragrance and check the latest prices.</p>
+    </section>
+
+    <div class="search-area">
+      <input
+        type="search"
+        id="searchInput"
+        placeholder="Search perfume or attar name..."
+        autocomplete="off"
+        aria-label="Search perfume or attar"
+      >
+      <button class="clear-btn" id="clearBtn" type="button">Clear</button>
     </div>
-    
-    <div id="list">Fetching live prices from Aaliya Luxury Perfume.</div>
-</div>
 
-<script>
-    const yourWhatsAppNumber = "919722999223"; 
-    const sheetUrl = 'https://docs.google.com/spreadsheets/d/e/2PACX-1vTzSeE0tPryPKE8gOSPKUhSxupwT-v85JTQLklrg8dXAAcQ4qbAW_iCV7Krjgs5LoH0QKP3qyqIsgj-/pub?output=csv';
+    <div class="filters">
+      <select id="sizeSelect" aria-label="Select size">
+        <option value="all">All Sizes</option>
+      </select>
 
-    let searchTimer;
+      <button class="refresh-btn" id="refreshBtn" type="button">
+        ↻ Refresh
+      </button>
+    </div>
 
-    // 1. Fetch data from Google Sheets
-    fetch(sheetUrl)
-        .then(res => res.text())
-        .then(csvText => {
-            const rows = csvText.split('\n').slice(1);
-            const listDiv = document.getElementById('list');
-            listDiv.innerHTML = ''; 
+    <div id="status" class="status">Loading latest prices...</div>
 
-            rows.forEach(row => {
-                const cols = row.split(',');
-                if (cols.length >= 2) {
-                    const name = cols[0].trim();
-                    const price = cols[1].trim();
-                    
-                    const itemDiv = document.createElement('div');
-                    itemDiv.className = 'item';
-                    
-                    const message = encodeURIComponent(`please send payment option for my perfume ${name} and ${price}.`);
-                    const waLink = `https://wa.me/${yourWhatsAppNumber}?text=${message}`;
+    <div class="results-heading">
+      <span id="resultCount">0 products</span>
+      <span>Prices in INR (₹)</span>
+    </div>
 
-                    itemDiv.innerHTML = `
-                        <div class="info-row">
-                            <span class="name">${name}</span>
-                            <span class="price">₹${price}</span>
-                        </div>
-                        <a href="${waLink}" class="wa-btn" target="_blank">WhatsApp 97 22 999 22 3 for the best price.</a>
-                    `;
-                    listDiv.appendChild(itemDiv);
-                }
+    <section id="productList" class="product-list"></section>
+  </main>
+
+  <footer>
+    <strong>AALIYA LUXURY PERFUME</strong><br>
+    Premium Perfumes & Attars<br>
+    For orders and enquiries, contact us on WhatsApp.
+  </footer>
+
+  <script>
+    // ==========================================
+    // GOOGLE SHEET CONFIGURATION
+    // ==========================================
+
+    const SHEET_CSV_URL =
+      "https://docs.google.com/spreadsheets/d/e/2PACX-1vQmuNzIAy1pWYcOR9d9VqQKWVhpwJv7qZdbckIELptD9YsgYBZ6uQJ2u2wX8zcu_J651bOGK9Mbt46i/pub?output=csv";
+
+    // WhatsApp number in international format, without + sign.
+    // Update this number if you want enquiries sent to your new number.
+    const WHATSAPP_NUMBER = "919722999223";
+
+    // ==========================================
+    // APP STATE
+    // ==========================================
+
+    let allProducts = [];
+    let sizeColumns = [];
+
+    const searchInput = document.getElementById("searchInput");
+    const sizeSelect = document.getElementById("sizeSelect");
+    const productList = document.getElementById("productList");
+    const statusBox = document.getElementById("status");
+    const resultCount = document.getElementById("resultCount");
+
+    // ==========================================
+    // CSV PARSER
+    // Supports commas and quotes inside cells.
+    // ==========================================
+
+    function parseCSV(text) {
+      const rows = [];
+      let row = [];
+      let cell = "";
+      let insideQuotes = false;
+
+      for (let i = 0; i < text.length; i++) {
+        const char = text[i];
+        const next = text[i + 1];
+
+        if (char === '"' && insideQuotes && next === '"') {
+          cell += '"';
+          i++;
+        } else if (char === '"') {
+          insideQuotes = !insideQuotes;
+        } else if (char === "," && !insideQuotes) {
+          row.push(cell);
+          cell = "";
+        } else if ((char === "\n" || char === "\r") && !insideQuotes) {
+          if (char === "\r" && next === "\n") i++;
+
+          row.push(cell);
+
+          if (row.some(value => value.trim() !== "")) {
+            rows.push(row);
+          }
+
+          row = [];
+          cell = "";
+        } else {
+          cell += char;
+        }
+      }
+
+      row.push(cell);
+
+      if (row.some(value => value.trim() !== "")) {
+        rows.push(row);
+      }
+
+      return rows;
+    }
+
+    // ==========================================
+    // HEADER HELPERS
+    // ==========================================
+
+    function normalizeHeader(value) {
+      return String(value || "")
+        .replace(/^\uFEFF/, "")
+        .trim()
+        .toLowerCase();
+    }
+
+    function findColumn(headers, possibleNames) {
+      return headers.findIndex(header =>
+        possibleNames.includes(normalizeHeader(header))
+      );
+    }
+
+    function formatPrice(value) {
+      const cleaned = String(value || "")
+        .replace(/[₹,\s]/g, "")
+        .trim();
+
+      if (!cleaned || !Number.isFinite(Number(cleaned))) {
+        return "";
+      }
+
+      return "₹" + Number(cleaned).toLocaleString("en-IN", {
+        maximumFractionDigits: 2
+      });
+    }
+
+    function escapeHTML(value) {
+      return String(value ?? "").replace(/[&<>"']/g, char => ({
+        "&": "&amp;",
+        "<": "&lt;",
+        ">": "&gt;",
+        '"': "&quot;",
+        "'": "&#039;"
+      })[char]);
+    }
+
+    // ==========================================
+    // LOAD GOOGLE SHEET DATA
+    // ==========================================
+
+    async function loadPrices() {
+      statusBox.className = "status";
+      statusBox.textContent = "Loading latest prices...";
+      productList.innerHTML = "";
+
+      try {
+        const url = SHEET_CSV_URL +
+          (SHEET_CSV_URL.includes("?") ? "&" : "?") +
+          "cache=" + Date.now();
+
+        const response = await fetch(url, { cache: "no-store" });
+
+        if (!response.ok) {
+          throw new Error("Unable to load Google Sheet.");
+        }
+
+        const csvText = await response.text();
+
+        if (
+          csvText.trim().startsWith("<!DOCTYPE html") ||
+          csvText.trim().startsWith("<html")
+        ) {
+          throw new Error("Google Sheet did not return CSV data. Check publishing settings.");
+        }
+
+        const rows = parseCSV(csvText);
+
+        if (rows.length < 2) {
+          throw new Error("No product data found in the Google Sheet.");
+        }
+
+        const headers = rows[0].map(value => value.trim());
+
+        const nameIndex = findColumn(headers, [
+          "name", "product", "product name", "perfume", "attar", "flavour", "flavor"
+        ]);
+
+        const variantIndex = findColumn(headers, [
+          "variant", "type", "version"
+        ]);
+
+        if (nameIndex === -1) {
+          throw new Error('Name column not found. Please use a "Name" header.');
+        }
+
+        // Automatically detect size columns such as 3ml, 6ml, 10ml.
+        sizeColumns = headers
+          .map((header, index) => {
+            const match = header.match(/(\d+(?:\.\d+)?)\s*ml/i);
+
+            if (!match) return null;
+
+            return {
+              label: match[1] + "ml",
+              value: String(match[1]),
+              index: index
+            };
+          })
+          .filter(Boolean);
+
+        if (sizeColumns.length === 0) {
+          throw new Error('No size columns found. Use headers such as "3ml", "6ml", "10ml".');
+        }
+
+        allProducts = rows.slice(1)
+          .map(row => {
+            const name = (row[nameIndex] || "").trim();
+            if (!name) return null;
+
+            const prices = {};
+
+            sizeColumns.forEach(size => {
+              prices[size.value] = (row[size.index] || "").trim();
             });
+
+            const variant = variantIndex >= 0
+              ? (row[variantIndex] || "").trim()
+              : "";
+
+            return {
+              name,
+              variant,
+              prices
+            };
+          })
+          .filter(Boolean);
+
+        populateSizeOptions();
+
+        statusBox.className = "status success";
+        statusBox.textContent =
+          "✓ Latest prices loaded successfully.";
+
+        renderProducts();
+
+      } catch (error) {
+        console.error(error);
+
+        statusBox.className = "status error";
+        statusBox.textContent =
+          "Unable to load prices: " + error.message +
+          " Please check that your Google Sheet is published to the web.";
+
+        resultCount.textContent = "0 products";
+      }
+    }
+
+    // ==========================================
+    // SIZE DROPDOWN
+    // ==========================================
+
+    function populateSizeOptions() {
+      const previousValue = sizeSelect.value;
+
+      sizeSelect.innerHTML = '<option value="all">All Sizes</option>';
+
+      sizeColumns.forEach(size => {
+        const option = document.createElement("option");
+        option.value = size.value;
+        option.textContent = size.label;
+        sizeSelect.appendChild(option);
+      });
+
+      if (
+        [...sizeSelect.options].some(option => option.value === previousValue)
+      ) {
+        sizeSelect.value = previousValue;
+      }
+    }
+
+    // ==========================================
+    // DISPLAY PRODUCTS
+    // ==========================================
+
+    function renderProducts() {
+      const query = searchInput.value.trim().toLowerCase();
+      const selectedSize = sizeSelect.value;
+
+      const filteredProducts = allProducts.filter(product => {
+        const searchableText =
+          (product.name + " " + product.variant).toLowerCase();
+
+        const matchesSearch = searchableText.includes(query);
+
+        const matchesSize =
+          selectedSize === "all" ||
+          Boolean(product.prices[selectedSize]);
+
+        return matchesSearch && matchesSize;
+      });
+
+      resultCount.textContent =
+        filteredProducts.length + " products found";
+
+      if (filteredProducts.length === 0) {
+        productList.innerHTML = `
+          <div class="empty">
+            <h3>No products found</h3>
+            <p>Try another perfume name or select a different size.</p>
+          </div>
+        `;
+        return;
+      }
+
+      productList.innerHTML = filteredProducts.map(product => {
+        const availableSizes = sizeColumns.filter(size =>
+          product.prices[size.value]
+        );
+
+        let displaySize = selectedSize;
+
+        if (displaySize === "all") {
+          displaySize = availableSizes.length
+            ? availableSizes[0].value
+            : "";
+        }
+
+        const currentPrice = displaySize
+          ? product.prices[displaySize]
+          : "";
+
+        const formattedPrice = formatPrice(currentPrice);
+
+        const sizeLabel = displaySize
+          ? displaySize + "ml"
+          : "Price unavailable";
+
+        const sizesText = availableSizes
+          .map(size => size.label)
+          .join(", ");
+
+        const whatsappMessage =
+          "Hello Aaliya Luxury Perfume, I am interested in " +
+          product.name +
+          (product.variant ? " - " + product.variant : "") +
+          (displaySize ? " (" + displaySize + "ml)" : "") +
+          ". Please share details.";
+
+        const whatsappLink =
+          "https://wa.me/" + WHATSAPP_NUMBER +
+          "?text=" + encodeURIComponent(whatsappMessage);
+
+        return `
+          <article class="product-card">
+            <div class="product-top">
+              <div>
+                <div class="product-name">
+                  ${escapeHTML(product.name)}
+                </div>
+
+                ${
+                  product.variant
+                    ? `<span class="variant">${escapeHTML(product.variant)}</span>`
+                    : ""
+                }
+              </div>
+
+              <div class="price-box">
+                <span class="price-label">PRICE</span>
+                <div class="price">
+                  ${formattedPrice || "Ask"}
+                </div>
+                <div class="size-label">${escapeHTML(sizeLabel)}</div>
+              </div>
+            </div>
+
+            <div class="product-bottom">
+              <div class="available-sizes">
+                Available sizes: ${escapeHTML(sizesText || "Contact us")}
+              </div>
+
+              <button
+                class="whatsapp-btn"
+                type="button"
+                onclick="openWhatsApp('${encodeURIComponent(whatsappMessage)}')"
+              >
+                WhatsApp Enquiry
+              </button>
+            </div>
+          </article>
+        `;
+      }).join("");
+    }
+
+    // ==========================================
+    // WHATSAPP ENQUIRY
+    // ==========================================
+
+    function openWhatsApp(encodedMessage) {
+      const message = decodeURIComponent(encodedMessage);
+      const link =
+        "https://wa.me/" + WHATSAPP_NUMBER +
+        "?text=" + encodeURIComponent(message);
+
+      if (typeof gtag === "function") {
+        gtag("event", "whatsapp_enquiry", {
+          event_category: "engagement"
         });
+      }
 
-    // 2. Filter logic with Analytics Tracking
-    function filter() {
-        let input = document.getElementById('search').value.toLowerCase().trim();
-        let items = document.getElementsByClassName('item');
-        let clearBtn = document.getElementById('clearBtn');
-
-        clearBtn.style.display = (input.length > 0) ? "block" : "none";
-
-        // ANALYTICS: Track what people search for after 1 second of no typing
-        clearTimeout(searchTimer);
-        if (input.length >= 3) {
-            searchTimer = setTimeout(() => {
-                gtag('event', 'search_perfume', {
-                    'search_term': input
-                });
-            }, 1000);
-        }
-        
-        for (let i = 0; i < items.length; i++) {
-            let text = items[i].innerText.toLowerCase();
-            if (input !== "" && text.includes(input)) {
-                items[i].classList.add('show');
-            } else {
-                items[i].classList.remove('show');
-            }
-        }
+      window.open(link, "_blank", "noopener");
     }
 
-    // 3. Clear Search Function
-    function clearSearch() {
-        document.getElementById('search').value = "";
-        filter();
-        document.getElementById('search').focus();
-    }
-</script>
+    // ==========================================
+    // EVENTS
+    // ==========================================
+
+    searchInput.addEventListener("input", () => {
+      renderProducts();
+
+      if (typeof gtag === "function") {
+        gtag("event", "price_search", {
+          search_term: searchInput.value.trim()
+        });
+      }
+    });
+
+    sizeSelect.addEventListener("change", renderProducts);
+
+    document.getElementById("clearBtn").addEventListener("click", () => {
+      searchInput.value = "";
+      sizeSelect.value = "all";
+      renderProducts();
+      searchInput.focus();
+    });
+
+    document.getElementById("refreshBtn").addEventListener("click", () => {
+      loadPrices();
+    });
+
+    // Load prices when page opens.
+    loadPrices();
+  </script>
 
 </body>
 </html>
